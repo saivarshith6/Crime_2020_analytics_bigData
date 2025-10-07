@@ -75,9 +75,7 @@ This project applies scalable PySpark techniques to analyze a large urban crime 
 - Correlate with socioeconomic data
 - Apply machine learning for prediction/forecasting
 
-## License
 
-[Your preferred open-source license]
 
 ## Contact
 
