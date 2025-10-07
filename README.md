@@ -1,5 +1,3 @@
-Here’s a sample README file structure with content tailored for your PySpark crime data analysis project. You can copy-paste this, tweaking it as needed for your actual workflow and results.
-
 ***
 
 # Crime Data Analysis with PySpark
